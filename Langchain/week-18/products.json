@@ -1,0 +1,1002 @@
+[
+    {
+        "id": 1,
+        "name": "iPhone 15",
+        "brand": "Apple",
+        "category": "Smartphone",
+        "price": 60000,
+        "stock": 25,
+        "rating": 4.7,
+        "description": "128GB storage, A16 Bionic processor, 48MP camera, suitable for photography and everyday use"
+    },
+    {
+        "id": 2,
+        "name": "iPhone 16",
+        "brand": "Apple",
+        "category": "Smartphone",
+        "price": 75000,
+        "stock": 20,
+        "rating": 4.8,
+        "description": "128GB storage, A18 processor, OLED display, suitable for gaming and photography"
+    },
+    {
+        "id": 3,
+        "name": "Samsung Galaxy S24",
+        "brand": "Samsung",
+        "category": "Smartphone",
+        "price": 55000,
+        "stock": 30,
+        "rating": 4.6,
+        "description": "256GB storage, AMOLED display, flagship camera, suitable for gaming and multitasking"
+    },
+    {
+        "id": 4,
+        "name": "Samsung Galaxy S24 Ultra",
+        "brand": "Samsung",
+        "category": "Smartphone",
+        "price": 110000,
+        "stock": 15,
+        "rating": 4.8,
+        "description": "256GB storage, 200MP camera, S Pen, premium gaming and photography smartphone"
+    },
+    {
+        "id": 5,
+        "name": "OnePlus 12",
+        "brand": "OnePlus",
+        "category": "Smartphone",
+        "price": 45000,
+        "stock": 40,
+        "rating": 4.6,
+        "description": "256GB storage, Snapdragon 8 Gen 3, fast charging, high-performance gaming"
+    },
+    {
+        "id": 6,
+        "name": "OnePlus 12R",
+        "brand": "OnePlus",
+        "category": "Smartphone",
+        "price": 35000,
+        "stock": 35,
+        "rating": 4.5,
+        "description": "128GB storage, AMOLED display, long battery life, suitable for gaming"
+    },
+    {
+        "id": 7,
+        "name": "Google Pixel 8",
+        "brand": "Google",
+        "category": "Smartphone",
+        "price": 48000,
+        "stock": 18,
+        "rating": 4.5,
+        "description": "128GB storage, Tensor G3 processor, AI photography and clean Android experience"
+    },
+    {
+        "id": 8,
+        "name": "Google Pixel 8 Pro",
+        "brand": "Google",
+        "category": "Smartphone",
+        "price": 70000,
+        "stock": 12,
+        "rating": 4.6,
+        "description": "Premium Android smartphone with advanced camera and AI photo editing"
+    },
+    {
+        "id": 9,
+        "name": "Redmi Note 13 Pro",
+        "brand": "Xiaomi",
+        "category": "Smartphone",
+        "price": 24000,
+        "stock": 50,
+        "rating": 4.3,
+        "description": "256GB storage, AMOLED display, 200MP camera, affordable smartphone"
+    },
+    {
+        "id": 10,
+        "name": "Realme 12 Pro",
+        "brand": "Realme",
+        "category": "Smartphone",
+        "price": 23000,
+        "stock": 45,
+        "rating": 4.2,
+        "description": "128GB storage, portrait camera, curved display, budget smartphone"
+    },
+    {
+        "id": 11,
+        "name": "Vivo V30",
+        "brand": "Vivo",
+        "category": "Smartphone",
+        "price": 32000,
+        "stock": 22,
+        "rating": 4.4,
+        "description": "256GB storage, AMOLED display, portrait photography and selfie camera"
+    },
+    {
+        "id": 12,
+        "name": "Oppo Reno 11",
+        "brand": "Oppo",
+        "category": "Smartphone",
+        "price": 29000,
+        "stock": 28,
+        "rating": 4.3,
+        "description": "128GB storage, fast charging, portrait camera and stylish design"
+    },
+    {
+        "id": 13,
+        "name": "Samsung Galaxy A55",
+        "brand": "Samsung",
+        "category": "Smartphone",
+        "price": 33000,
+        "stock": 32,
+        "rating": 4.4,
+        "description": "128GB storage, AMOLED display, water resistance and everyday performance"
+    },
+    {
+        "id": 14,
+        "name": "Motorola Edge 50 Pro",
+        "brand": "Motorola",
+        "category": "Smartphone",
+        "price": 31000,
+        "stock": 24,
+        "rating": 4.4,
+        "description": "256GB storage, fast charging, OLED display and clean Android software"
+    },
+    {
+        "id": 15,
+        "name": "Nothing Phone 2a",
+        "brand": "Nothing",
+        "category": "Smartphone",
+        "price": 24000,
+        "stock": 30,
+        "rating": 4.4,
+        "description": "128GB storage, AMOLED display, unique design and everyday performance"
+    },
+    {
+        "id": 16,
+        "name": "Dell Inspiron 15",
+        "brand": "Dell",
+        "category": "Laptop",
+        "price": 50000,
+        "stock": 20,
+        "rating": 4.3,
+        "description": "Intel Core i5, 16GB RAM, 512GB SSD, suitable for programming and office work"
+    },
+    {
+        "id": 17,
+        "name": "Dell XPS 13",
+        "brand": "Dell",
+        "category": "Laptop",
+        "price": 120000,
+        "stock": 8,
+        "rating": 4.7,
+        "description": "Intel Core Ultra processor, 16GB RAM, lightweight premium laptop for developers"
+    },
+    {
+        "id": 18,
+        "name": "HP Pavilion 15",
+        "brand": "HP",
+        "category": "Laptop",
+        "price": 65000,
+        "stock": 18,
+        "rating": 4.4,
+        "description": "Intel Core i7, 16GB RAM, 512GB SSD, suitable for software development and multitasking"
+    },
+    {
+        "id": 19,
+        "name": "HP Victus 15",
+        "brand": "HP",
+        "category": "Laptop",
+        "price": 75000,
+        "stock": 15,
+        "rating": 4.5,
+        "description": "AMD Ryzen 5, 16GB RAM, dedicated graphics, suitable for gaming and video editing"
+    },
+    {
+        "id": 20,
+        "name": "MacBook Air M2",
+        "brand": "Apple",
+        "category": "Laptop",
+        "price": 85000,
+        "stock": 20,
+        "rating": 4.8,
+        "description": "Apple M2 chip, 8GB RAM, 256GB SSD, lightweight laptop for web development"
+    },
+    {
+        "id": 21,
+        "name": "MacBook Air M3",
+        "brand": "Apple",
+        "category": "Laptop",
+        "price": 110000,
+        "stock": 15,
+        "rating": 4.8,
+        "description": "Apple M3 chip, 16GB RAM, 512GB SSD, suitable for full stack development"
+    },
+    {
+        "id": 22,
+        "name": "MacBook Pro M3",
+        "brand": "Apple",
+        "category": "Laptop",
+        "price": 160000,
+        "stock": 10,
+        "rating": 4.9,
+        "description": "Apple M3 chip, 16GB RAM, premium display, suitable for professional development and video editing"
+    },
+    {
+        "id": 23,
+        "name": "Lenovo IdeaPad Slim 3",
+        "brand": "Lenovo",
+        "category": "Laptop",
+        "price": 42000,
+        "stock": 30,
+        "rating": 4.2,
+        "description": "Intel Core i5, 8GB RAM, 512GB SSD, affordable laptop for students and office work"
+    },
+    {
+        "id": 24,
+        "name": "Lenovo ThinkPad E14",
+        "brand": "Lenovo",
+        "category": "Laptop",
+        "price": 68000,
+        "stock": 18,
+        "rating": 4.5,
+        "description": "Intel Core i5, 16GB RAM, 512GB SSD, business laptop for programming"
+    },
+    {
+        "id": 25,
+        "name": "Lenovo Legion 5",
+        "brand": "Lenovo",
+        "category": "Laptop",
+        "price": 105000,
+        "stock": 12,
+        "rating": 4.7,
+        "description": "AMD Ryzen 7, 16GB RAM, NVIDIA RTX graphics, gaming and video editing laptop"
+    },
+    {
+        "id": 26,
+        "name": "ASUS VivoBook 15",
+        "brand": "ASUS",
+        "category": "Laptop",
+        "price": 45000,
+        "stock": 28,
+        "rating": 4.3,
+        "description": "Intel Core i5, 8GB RAM, 512GB SSD, suitable for students and beginner programmers"
+    },
+    {
+        "id": 27,
+        "name": "ASUS TUF Gaming F15",
+        "brand": "ASUS",
+        "category": "Laptop",
+        "price": 80000,
+        "stock": 20,
+        "rating": 4.5,
+        "description": "Intel Core i7, 16GB RAM, RTX graphics, high refresh rate gaming display"
+    },
+    {
+        "id": 28,
+        "name": "ASUS ROG Strix G16",
+        "brand": "ASUS",
+        "category": "Laptop",
+        "price": 135000,
+        "stock": 7,
+        "rating": 4.8,
+        "description": "Intel Core i9, 32GB RAM, RTX graphics, professional gaming and 3D rendering"
+    },
+    {
+        "id": 29,
+        "name": "Acer Aspire 5",
+        "brand": "Acer",
+        "category": "Laptop",
+        "price": 48000,
+        "stock": 25,
+        "rating": 4.3,
+        "description": "Intel Core i5, 16GB RAM, 512GB SSD, suitable for React and Node.js development"
+    },
+    {
+        "id": 30,
+        "name": "Acer Nitro V",
+        "brand": "Acer",
+        "category": "Laptop",
+        "price": 72000,
+        "stock": 18,
+        "rating": 4.4,
+        "description": "Intel Core i5, 16GB RAM, NVIDIA RTX graphics, suitable for gaming and editing"
+    },
+    {
+        "id": 31,
+        "name": "MSI Modern 14",
+        "brand": "MSI",
+        "category": "Laptop",
+        "price": 47000,
+        "stock": 22,
+        "rating": 4.2,
+        "description": "Intel Core i5, 16GB RAM, lightweight laptop for office work and programming"
+    },
+    {
+        "id": 32,
+        "name": "MSI Katana 15",
+        "brand": "MSI",
+        "category": "Laptop",
+        "price": 95000,
+        "stock": 10,
+        "rating": 4.5,
+        "description": "Intel Core i7, 16GB RAM, RTX graphics, suitable for gaming and machine learning experiments"
+    },
+    {
+        "id": 33,
+        "name": "Samsung Galaxy Book4",
+        "brand": "Samsung",
+        "category": "Laptop",
+        "price": 60000,
+        "stock": 14,
+        "rating": 4.4,
+        "description": "Intel Core processor, 16GB RAM, lightweight laptop for productivity"
+    },
+    {
+        "id": 34,
+        "name": "Microsoft Surface Laptop 5",
+        "brand": "Microsoft",
+        "category": "Laptop",
+        "price": 98000,
+        "stock": 8,
+        "rating": 4.5,
+        "description": "Intel Core i5, 16GB RAM, touchscreen display and premium business design"
+    },
+    {
+        "id": 35,
+        "name": "HP Chromebook 14",
+        "brand": "HP",
+        "category": "Laptop",
+        "price": 26000,
+        "stock": 35,
+        "rating": 4.0,
+        "description": "4GB RAM, ChromeOS, affordable laptop for browsing and online classes"
+    },
+    {
+        "id": 36,
+        "name": "Sony WH-1000XM5",
+        "brand": "Sony",
+        "category": "Headphone",
+        "price": 28000,
+        "stock": 20,
+        "rating": 4.8,
+        "description": "Wireless over-ear headphones with active noise cancellation and premium sound"
+    },
+    {
+        "id": 37,
+        "name": "Sony WH-CH520",
+        "brand": "Sony",
+        "category": "Headphone",
+        "price": 4500,
+        "stock": 40,
+        "rating": 4.4,
+        "description": "Affordable wireless headphones with long battery life"
+    },
+    {
+        "id": 38,
+        "name": "JBL Tune 760NC",
+        "brand": "JBL",
+        "category": "Headphone",
+        "price": 6500,
+        "stock": 30,
+        "rating": 4.4,
+        "description": "Bluetooth over-ear headphones with active noise cancellation"
+    },
+    {
+        "id": 39,
+        "name": "JBL Tune 510BT",
+        "brand": "JBL",
+        "category": "Headphone",
+        "price": 3000,
+        "stock": 45,
+        "rating": 4.3,
+        "description": "Wireless headphones with bass sound and portable design"
+    },
+    {
+        "id": 40,
+        "name": "Boat Rockerz 450",
+        "brand": "Boat",
+        "category": "Headphone",
+        "price": 1500,
+        "stock": 70,
+        "rating": 4.1,
+        "description": "Budget Bluetooth headphones for music and everyday use"
+    },
+    {
+        "id": 41,
+        "name": "Apple AirPods Pro 2",
+        "brand": "Apple",
+        "category": "Earbuds",
+        "price": 24000,
+        "stock": 22,
+        "rating": 4.8,
+        "description": "Wireless earbuds with active noise cancellation and transparency mode"
+    },
+    {
+        "id": 42,
+        "name": "Samsung Galaxy Buds2 Pro",
+        "brand": "Samsung",
+        "category": "Earbuds",
+        "price": 12000,
+        "stock": 25,
+        "rating": 4.5,
+        "description": "Premium wireless earbuds with noise cancellation and immersive audio"
+    },
+    {
+        "id": 43,
+        "name": "OnePlus Buds 3",
+        "brand": "OnePlus",
+        "category": "Earbuds",
+        "price": 5500,
+        "stock": 35,
+        "rating": 4.4,
+        "description": "Wireless earbuds with noise cancellation and fast charging"
+    },
+    {
+        "id": 44,
+        "name": "Realme Buds Air 5",
+        "brand": "Realme",
+        "category": "Earbuds",
+        "price": 3500,
+        "stock": 45,
+        "rating": 4.3,
+        "description": "Affordable wireless earbuds with active noise cancellation"
+    },
+    {
+        "id": 45,
+        "name": "Boat Airdopes 141",
+        "brand": "Boat",
+        "category": "Earbuds",
+        "price": 1300,
+        "stock": 80,
+        "rating": 4.0,
+        "description": "Budget wireless earbuds for calls and music"
+    },
+    {
+        "id": 46,
+        "name": "JBL Flip 6",
+        "brand": "JBL",
+        "category": "Speaker",
+        "price": 10000,
+        "stock": 24,
+        "rating": 4.6,
+        "description": "Portable waterproof Bluetooth speaker with powerful sound"
+    },
+    {
+        "id": 47,
+        "name": "JBL Go 3",
+        "brand": "JBL",
+        "category": "Speaker",
+        "price": 3000,
+        "stock": 40,
+        "rating": 4.4,
+        "description": "Compact waterproof Bluetooth speaker for travel"
+    },
+    {
+        "id": 48,
+        "name": "Sony SRS-XB100",
+        "brand": "Sony",
+        "category": "Speaker",
+        "price": 4500,
+        "stock": 28,
+        "rating": 4.4,
+        "description": "Portable wireless speaker with compact design and long battery life"
+    },
+    {
+        "id": 49,
+        "name": "Boat Stone 350",
+        "brand": "Boat",
+        "category": "Speaker",
+        "price": 1800,
+        "stock": 60,
+        "rating": 4.1,
+        "description": "Affordable portable Bluetooth speaker for outdoor music"
+    },
+    {
+        "id": 50,
+        "name": "Marshall Emberton II",
+        "brand": "Marshall",
+        "category": "Speaker",
+        "price": 17000,
+        "stock": 12,
+        "rating": 4.7,
+        "description": "Premium portable Bluetooth speaker with rich sound and classic design"
+    },
+    {
+        "id": 51,
+        "name": "Apple Watch Series 9",
+        "brand": "Apple",
+        "category": "Smartwatch",
+        "price": 35000,
+        "stock": 20,
+        "rating": 4.7,
+        "description": "Fitness tracking, heart rate monitoring, GPS and iPhone connectivity"
+    },
+    {
+        "id": 52,
+        "name": "Apple Watch Ultra 2",
+        "brand": "Apple",
+        "category": "Smartwatch",
+        "price": 85000,
+        "stock": 8,
+        "rating": 4.8,
+        "description": "Premium rugged smartwatch with GPS and outdoor fitness tracking"
+    },
+    {
+        "id": 53,
+        "name": "Samsung Galaxy Watch6",
+        "brand": "Samsung",
+        "category": "Smartwatch",
+        "price": 22000,
+        "stock": 25,
+        "rating": 4.5,
+        "description": "AMOLED smartwatch with fitness tracking, sleep monitoring and Android connectivity"
+    },
+    {
+        "id": 54,
+        "name": "Samsung Galaxy Watch7",
+        "brand": "Samsung",
+        "category": "Smartwatch",
+        "price": 30000,
+        "stock": 18,
+        "rating": 4.6,
+        "description": "Smartwatch with GPS, workout tracking and advanced fitness features"
+    },
+    {
+        "id": 55,
+        "name": "Noise ColorFit Pro 5",
+        "brand": "Noise",
+        "category": "Smartwatch",
+        "price": 4000,
+        "stock": 50,
+        "rating": 4.1,
+        "description": "Affordable smartwatch with Bluetooth calling and fitness tracking"
+    },
+    {
+        "id": 56,
+        "name": "Boat Wave Call",
+        "brand": "Boat",
+        "category": "Smartwatch",
+        "price": 2000,
+        "stock": 65,
+        "rating": 4.0,
+        "description": "Budget smartwatch with Bluetooth calling and activity tracking"
+    },
+    {
+        "id": 57,
+        "name": "Amazfit GTR 4",
+        "brand": "Amazfit",
+        "category": "Smartwatch",
+        "price": 15000,
+        "stock": 20,
+        "rating": 4.5,
+        "description": "GPS smartwatch with AMOLED display and long battery life"
+    },
+    {
+        "id": 58,
+        "name": "Garmin Forerunner 265",
+        "brand": "Garmin",
+        "category": "Smartwatch",
+        "price": 45000,
+        "stock": 10,
+        "rating": 4.7,
+        "description": "Advanced GPS running watch for athletes and fitness enthusiasts"
+    },
+    {
+        "id": 59,
+        "name": "Fitbit Charge 6",
+        "brand": "Fitbit",
+        "category": "Fitness Band",
+        "price": 14000,
+        "stock": 18,
+        "rating": 4.4,
+        "description": "Fitness tracker with heart rate monitoring and activity tracking"
+    },
+    {
+        "id": 60,
+        "name": "Xiaomi Smart Band 8",
+        "brand": "Xiaomi",
+        "category": "Fitness Band",
+        "price": 3500,
+        "stock": 40,
+        "rating": 4.3,
+        "description": "Affordable fitness band with AMOLED display and workout tracking"
+    },
+    {
+        "id": 61,
+        "name": "Samsung Crystal 4K TV 55",
+        "brand": "Samsung",
+        "category": "Television",
+        "price": 45000,
+        "stock": 15,
+        "rating": 4.5,
+        "description": "55 inch 4K smart television with streaming applications"
+    },
+    {
+        "id": 62,
+        "name": "Samsung QLED TV 65",
+        "brand": "Samsung",
+        "category": "Television",
+        "price": 95000,
+        "stock": 8,
+        "rating": 4.7,
+        "description": "65 inch QLED 4K smart television with vibrant colors"
+    },
+    {
+        "id": 63,
+        "name": "LG OLED C3 55",
+        "brand": "LG",
+        "category": "Television",
+        "price": 125000,
+        "stock": 6,
+        "rating": 4.8,
+        "description": "55 inch OLED 4K television suitable for movies and console gaming"
+    },
+    {
+        "id": 64,
+        "name": "LG UHD TV 43",
+        "brand": "LG",
+        "category": "Television",
+        "price": 32000,
+        "stock": 20,
+        "rating": 4.4,
+        "description": "43 inch 4K smart television for home entertainment"
+    },
+    {
+        "id": 65,
+        "name": "Sony Bravia X75L",
+        "brand": "Sony",
+        "category": "Television",
+        "price": 55000,
+        "stock": 12,
+        "rating": 4.6,
+        "description": "55 inch 4K Google TV with high-quality picture processing"
+    },
+    {
+        "id": 66,
+        "name": "Sony Bravia X90L",
+        "brand": "Sony",
+        "category": "Television",
+        "price": 110000,
+        "stock": 7,
+        "rating": 4.8,
+        "description": "65 inch 4K television with full-array backlight and gaming features"
+    },
+    {
+        "id": 67,
+        "name": "Xiaomi Smart TV X43",
+        "brand": "Xiaomi",
+        "category": "Television",
+        "price": 25000,
+        "stock": 25,
+        "rating": 4.3,
+        "description": "Affordable 43 inch 4K smart television with streaming support"
+    },
+    {
+        "id": 68,
+        "name": "TCL C645",
+        "brand": "TCL",
+        "category": "Television",
+        "price": 40000,
+        "stock": 18,
+        "rating": 4.4,
+        "description": "55 inch QLED smart television with Dolby Vision support"
+    },
+    {
+        "id": 69,
+        "name": "Hisense U7K",
+        "brand": "Hisense",
+        "category": "Television",
+        "price": 65000,
+        "stock": 10,
+        "rating": 4.5,
+        "description": "55 inch Mini LED television suitable for movies and gaming"
+    },
+    {
+        "id": 70,
+        "name": "OnePlus Y Series TV",
+        "brand": "OnePlus",
+        "category": "Television",
+        "price": 22000,
+        "stock": 0,
+        "rating": 4.2,
+        "description": "Budget smart television with Android TV and streaming applications"
+    },
+    {
+        "id": 71,
+        "name": "Logitech M185",
+        "brand": "Logitech",
+        "category": "Mouse",
+        "price": 800,
+        "stock": 100,
+        "rating": 4.3,
+        "description": "Affordable wireless mouse for office work and everyday use"
+    },
+    {
+        "id": 72,
+        "name": "Logitech MX Master 3S",
+        "brand": "Logitech",
+        "category": "Mouse",
+        "price": 9500,
+        "stock": 20,
+        "rating": 4.8,
+        "description": "Ergonomic wireless mouse with precision scrolling for developers and designers"
+    },
+    {
+        "id": 73,
+        "name": "Logitech G502 Hero",
+        "brand": "Logitech",
+        "category": "Mouse",
+        "price": 4000,
+        "stock": 30,
+        "rating": 4.6,
+        "description": "Wired gaming mouse with programmable buttons and adjustable sensitivity"
+    },
+    {
+        "id": 74,
+        "name": "Razer DeathAdder V2",
+        "brand": "Razer",
+        "category": "Mouse",
+        "price": 4500,
+        "stock": 25,
+        "rating": 4.5,
+        "description": "Ergonomic gaming mouse with precision optical sensor"
+    },
+    {
+        "id": 75,
+        "name": "HP Wireless Mouse 200",
+        "brand": "HP",
+        "category": "Mouse",
+        "price": 1000,
+        "stock": 70,
+        "rating": 4.1,
+        "description": "Compact wireless mouse suitable for laptop users"
+    },
+    {
+        "id": 76,
+        "name": "Logitech K380",
+        "brand": "Logitech",
+        "category": "Keyboard",
+        "price": 3000,
+        "stock": 40,
+        "rating": 4.5,
+        "description": "Compact Bluetooth keyboard with multi-device connectivity"
+    },
+    {
+        "id": 77,
+        "name": "Logitech MX Keys S",
+        "brand": "Logitech",
+        "category": "Keyboard",
+        "price": 11000,
+        "stock": 15,
+        "rating": 4.7,
+        "description": "Premium wireless backlit keyboard for programming and productivity"
+    },
+    {
+        "id": 78,
+        "name": "Keychron K2",
+        "brand": "Keychron",
+        "category": "Keyboard",
+        "price": 8000,
+        "stock": 20,
+        "rating": 4.6,
+        "description": "Wireless mechanical keyboard suitable for developers and typing"
+    },
+    {
+        "id": 79,
+        "name": "Razer BlackWidow V3",
+        "brand": "Razer",
+        "category": "Keyboard",
+        "price": 10000,
+        "stock": 12,
+        "rating": 4.5,
+        "description": "Mechanical gaming keyboard with RGB lighting"
+    },
+    {
+        "id": 80,
+        "name": "Redragon K552",
+        "brand": "Redragon",
+        "category": "Keyboard",
+        "price": 2500,
+        "stock": 45,
+        "rating": 4.3,
+        "description": "Affordable mechanical keyboard suitable for gaming and programming"
+    },
+    {
+        "id": 81,
+        "name": "Dell P2422H",
+        "brand": "Dell",
+        "category": "Monitor",
+        "price": 14000,
+        "stock": 22,
+        "rating": 4.5,
+        "description": "24 inch Full HD IPS monitor suitable for programming and office work"
+    },
+    {
+        "id": 82,
+        "name": "Dell UltraSharp U2723QE",
+        "brand": "Dell",
+        "category": "Monitor",
+        "price": 48000,
+        "stock": 10,
+        "rating": 4.8,
+        "description": "27 inch 4K monitor with USB-C connectivity for developers and designers"
+    },
+    {
+        "id": 83,
+        "name": "LG UltraGear 27GN800",
+        "brand": "LG",
+        "category": "Monitor",
+        "price": 25000,
+        "stock": 18,
+        "rating": 4.6,
+        "description": "27 inch QHD gaming monitor with high refresh rate"
+    },
+    {
+        "id": 84,
+        "name": "Samsung Odyssey G5",
+        "brand": "Samsung",
+        "category": "Monitor",
+        "price": 23000,
+        "stock": 20,
+        "rating": 4.5,
+        "description": "Curved QHD gaming monitor with high refresh rate"
+    },
+    {
+        "id": 85,
+        "name": "BenQ GW2480",
+        "brand": "BenQ",
+        "category": "Monitor",
+        "price": 9000,
+        "stock": 30,
+        "rating": 4.4,
+        "description": "24 inch IPS monitor with eye-care technology for office work"
+    },
+    {
+        "id": 86,
+        "name": "ASUS ProArt PA278QV",
+        "brand": "ASUS",
+        "category": "Monitor",
+        "price": 28000,
+        "stock": 12,
+        "rating": 4.6,
+        "description": "27 inch QHD monitor with accurate colors for graphic design"
+    },
+    {
+        "id": 87,
+        "name": "Acer Nitro VG240Y",
+        "brand": "Acer",
+        "category": "Monitor",
+        "price": 11000,
+        "stock": 28,
+        "rating": 4.3,
+        "description": "24 inch Full HD gaming monitor with IPS display"
+    },
+    {
+        "id": 88,
+        "name": "LG 29WQ600",
+        "brand": "LG",
+        "category": "Monitor",
+        "price": 22000,
+        "stock": 15,
+        "rating": 4.5,
+        "description": "29 inch ultrawide monitor suitable for coding and multitasking"
+    },
+    {
+        "id": 89,
+        "name": "Samsung Smart Monitor M7",
+        "brand": "Samsung",
+        "category": "Monitor",
+        "price": 32000,
+        "stock": 14,
+        "rating": 4.5,
+        "description": "32 inch 4K smart monitor with streaming and productivity features"
+    },
+    {
+        "id": 90,
+        "name": "HP M24f",
+        "brand": "HP",
+        "category": "Monitor",
+        "price": 10000,
+        "stock": 25,
+        "rating": 4.3,
+        "description": "24 inch Full HD slim monitor for home office and programming"
+    },
+    {
+        "id": 91,
+        "name": "Samsung T7 SSD 1TB",
+        "brand": "Samsung",
+        "category": "Storage",
+        "price": 8500,
+        "stock": 30,
+        "rating": 4.7,
+        "description": "1TB portable external SSD with high-speed USB connectivity"
+    },
+    {
+        "id": 92,
+        "name": "SanDisk Extreme SSD 1TB",
+        "brand": "SanDisk",
+        "category": "Storage",
+        "price": 9500,
+        "stock": 25,
+        "rating": 4.6,
+        "description": "1TB rugged portable SSD for photographers and video editors"
+    },
+    {
+        "id": 93,
+        "name": "WD My Passport 2TB",
+        "brand": "Western Digital",
+        "category": "Storage",
+        "price": 6500,
+        "stock": 35,
+        "rating": 4.4,
+        "description": "2TB external hard drive suitable for backups and file storage"
+    },
+    {
+        "id": 94,
+        "name": "Seagate Expansion 4TB",
+        "brand": "Seagate",
+        "category": "Storage",
+        "price": 9500,
+        "stock": 20,
+        "rating": 4.4,
+        "description": "4TB external hard drive for large media files and backups"
+    },
+    {
+        "id": 95,
+        "name": "Crucial P3 Plus 1TB",
+        "brand": "Crucial",
+        "category": "Storage",
+        "price": 6000,
+        "stock": 40,
+        "rating": 4.5,
+        "description": "1TB NVMe SSD for desktop and laptop performance upgrades"
+    },
+    {
+        "id": 96,
+        "name": "Anker PowerCore 20000",
+        "brand": "Anker",
+        "category": "Power Bank",
+        "price": 3500,
+        "stock": 45,
+        "rating": 4.5,
+        "description": "20000mAh portable power bank suitable for travel and smartphones"
+    },
+    {
+        "id": 97,
+        "name": "Xiaomi Power Bank 10000",
+        "brand": "Xiaomi",
+        "category": "Power Bank",
+        "price": 1500,
+        "stock": 70,
+        "rating": 4.3,
+        "description": "10000mAh compact power bank with fast charging"
+    },
+    {
+        "id": 98,
+        "name": "TP-Link Archer AX23",
+        "brand": "TP-Link",
+        "category": "Router",
+        "price": 4500,
+        "stock": 30,
+        "rating": 4.4,
+        "description": "Wi-Fi 6 dual-band router suitable for home internet and streaming"
+    },
+    {
+        "id": 99,
+        "name": "Logitech C920",
+        "brand": "Logitech",
+        "category": "Webcam",
+        "price": 6500,
+        "stock": 25,
+        "rating": 4.5,
+        "description": "Full HD 1080p webcam suitable for online meetings and remote work"
+    },
+    {
+        "id": 100,
+        "name": "Elgato Stream Deck MK2",
+        "brand": "Elgato",
+        "category": "Accessory",
+        "price": 15000,
+        "stock": 10,
+        "rating": 4.7,
+        "description": "Programmable shortcut controller for streaming, productivity and workflow automation"
+    }
+]
